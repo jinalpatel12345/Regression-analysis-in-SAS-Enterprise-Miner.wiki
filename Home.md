@@ -33,11 +33,11 @@ Regression node
 ![image](https://user-images.githubusercontent.com/50104405/161171376-db270596-4273-4f5d-bfed-2c7e1018c49d.png)
 
 Regression node is used to fit both linear and logistic regression.
-Input coding property used to specify the coding method that you want to use with class variables
-Generalized linear model(GLM) specifying how to interpret coefficients for categorical variables
+Input coding property used to specify the coding method that you want to use with class variables.
+Generalized linear model(GLM) specifying how to interpret coefficients for categorical variables.
 
 
-Take away
+**Take away**
 
 * The score rankings overlay plot displays both train and validate statistics on the same axis.
 
